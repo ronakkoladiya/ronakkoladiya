@@ -59,9 +59,9 @@ Here are some ideas to get you started:
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td>
       <a href="https://www.github.com/ronakkoladiya">
-       <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakkoladiya&langs_count=8&layout=compact&theme=github_dark_dimmed&hide_border=true" style="width: 100%; height: 200px"/>
+       <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakkoladiya&langs_count=8&layout=compact&theme=github_dark_dimmed&hide_border=true" style="width: 100%;"/>
       </a>
     </td>
   </tr>
