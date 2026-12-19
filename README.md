@@ -66,7 +66,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <a href="https://www.github.com/ronakkoladiya">
-        <img src="https://github-profile-trophy.vercel.app/?username=ronakkoladiya&theme=dark_dimmed&no-frame=true&row=2&column=3" alt="GitHub Trophies" width="100%" />
+        <img src="https://github-profile-trophy-fork-two.vercel.app/?username=ronakkoladiya&theme=dark_dimmed&no-frame=true&row=2&column=3" alt="GitHub Trophies" width="100%" />
       </a>
     </td>
   </tr>
