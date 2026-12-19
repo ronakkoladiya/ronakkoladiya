@@ -1,0 +1,33 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #22272e; }
+    .bar { fill: #2d333b; }
+    .text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; fill: #adbac7; }
+    .title { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; fill: #768390; }
+    .key { fill: #6cb6ff; }
+    .str { fill: #96d0ff; }
+    .ok { fill: #57ab5a; }
+    .dim { fill: #768390; }
+    .cursor { fill: #539bf5; animation: blink 1.1s steps(2, start) infinite; }
+    .pulse { fill: #57ab5a; animation: pulse 2s ease-in-out infinite; }
+    @keyframes blink { to { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+  <rect class="bg" width="495" height="195" rx="6" />
+  <rect class="bar" width="495" height="28" rx="6" />
+  <rect class="bar" y="14" width="495" height="14" />
+  <circle cx="18" cy="14" r="5" fill="#f47067" />
+  <circle cx="36" cy="14" r="5" fill="#e0823d" />
+  <circle cx="54" cy="14" r="5" fill="#57ab5a" />
+  <text x="247" y="18" text-anchor="middle" class="title">ronak@dev: ~/now</text>
+  <circle class="pulse" cx="475" cy="14" r="4" />
+
+  <text x="22" y="54" class="text"><tspan class="ok">❯</tspan> cat now.json</text>
+  <text x="22" y="76" class="text"><tspan class="dim">{</tspan></text>
+  <text x="38" y="96" class="text"><tspan class="key">"building"</tspan>: <tspan class="str">"Full-stack &amp; 3D web apps"</tspan>,</text>
+  <text x="38" y="116" class="text"><tspan class="key">"stack"</tspan>: <tspan class="str">"Next.js · Node · Three.js"</tspan>,</text>
+  <text x="38" y="136" class="text"><tspan class="key">"status"</tspan>: <tspan class="ok">"Open to cool ideas"</tspan></text>
+  <text x="22" y="156" class="text"><tspan class="dim">}</tspan></text>
+  <text x="22" y="176" class="text"><tspan class="ok">❯</tspan></text>
+  <rect class="cursor" x="36" y="165" width="7" height="13" rx="1" />
+</svg>
