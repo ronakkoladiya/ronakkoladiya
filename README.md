@@ -64,6 +64,11 @@ Here are some ideas to get you started:
        <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakkoladiya&langs_count=8&layout=compact&theme=github_dark_dimmed&hide_border=true" style="width: 100%;"/>
       </a>
     </td>
+    <td>
+      <a href="https://www.github.com/ronakkoladiya">
+        <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dark&quoteCategory=programming" alt="Random Programming Quote" width="100%" />
+      </a>
+    </td>
   </tr>
 </table>
 
