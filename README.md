@@ -61,7 +61,7 @@ Here are some ideas to get you started:
   <tr>
     <td colspan="2">
       <a href="https://www.github.com/ronakkoladiya">
-       <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakkoladiya&langs_count=8&layout=compact&theme=github_dark_dimmed&hide_border=true" style="width: 100%;"/>
+       <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakkoladiya&langs_count=8&layout=compact&theme=github_dark_dimmed&hide_border=true" style="width: 50%;"/>
       </a>
     </td>
   </tr>
