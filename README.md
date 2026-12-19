@@ -78,7 +78,7 @@ Here are some ideas to get you started:
   </a>
     
   <a href="https://in.linkedin.com/in/ronak-koladiya-a4839524b" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white">
+    <img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin-white&logoColor=white" />
   </a>
 
   <a href="https://ronakkoladiya.vercel.app" target="_blank">
